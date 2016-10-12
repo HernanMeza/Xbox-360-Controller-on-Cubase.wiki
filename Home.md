@@ -18,3 +18,5 @@ Configure manually the midi output and channel, finally press Run
 ![](http://image.prntscr.com/image/676cb8c8f5464698a9f8a3f9b0e4e3c1.png)
 
 Open Cubase and create a new Key Command for the Monitor button of the control; the command will be Ctrl+Shift+M
+
+ENJOY!

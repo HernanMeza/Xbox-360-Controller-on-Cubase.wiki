@@ -2,7 +2,7 @@
 
 ![](http://image.prntscr.com/image/a03c4dada964495593be64c2d76dadfa.png)
 
-Well i found a way to use our Xbox controller in cubase i tested in cubase elements 8; so we're gonna need the following softwares
+Well i found a way to use our Xbox controller in cubase i tested in cubase elements 8; so we're gonna need the following software
 
 1. GlovePIE
 1. LoopMidi / Loopbe1
